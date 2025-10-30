@@ -1,0 +1,4 @@
+/* src/styles/index.css */
+/* Importar todos los estilos en orden */
+@import './Base/reset.css';
+@import './Base/variables.css';
